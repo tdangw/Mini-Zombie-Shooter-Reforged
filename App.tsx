@@ -21,7 +21,7 @@ import WorldTooltip from './components/WorldTooltip';
 import { Quest } from './game/systems/QuestSystem';
 import { CharacterSaveData } from './game/systems/SaveManager';
 import { Zombie } from './game/entities/Zombie';
-import { Decoration } from './entities/Decoration';
+import { Decoration } from './game/entities/Decoration';
 import { LootEntity } from './game/entities/LootEntity';
 
 const App: React.FC = () => {
