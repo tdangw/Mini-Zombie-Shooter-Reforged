@@ -1,0 +1,5 @@
+{
+  "name": "Mini Zombie Shooter Reforged",
+  "description": "A scalable React/TypeScript port of the Mini Zombie Shooter, architected for future expansions like Shops, Inventory, and Bosses.",
+  "requestFramePermissions": []
+}
